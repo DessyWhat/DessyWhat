@@ -1,4 +1,4 @@
-# Hi, I'm Khalid "Dessy" Sheikh 👋
+# Hi, I'm Khalid also known as Dessy Online. 👋
 
 Help Desk Technician moving into cybersecurity, working toward a SOC analyst role. I spend my time on detection engineering, log analysis, and documentation — and building homelabs to practice all three.
 
