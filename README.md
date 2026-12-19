@@ -30,7 +30,6 @@ Microsoft AZ-900 · ITIL 4 Foundation · Linux Essentials
 
 - **[docker-homelab-stack](https://github.com/DessyWhat/docker-homelab-stack)** — Dockerized SIEM/homelab stack (Wazuh, Grafana, Prometheus, Suricata, OPNsense).
 - **[Hermes-SOC-Agent](https://github.com/DessyWhat/Hermes-SOC-Agent)** — A Hermes agent that triages Wazuh alerts and emails summaries.
-#- **[website-main](https://github.com/DessyWhat/website-main)** — My Hugo personal site, deployed on Cloudflare.
 - **[Splunk-BOTS](https://github.com/DessyWhat/Splunk-BOTS)** — Splunk Boss of the SOC challenges.
 - **[KC7-KQL-Labs](https://github.com/DessyWhat/KC7-KQL-Labs)** — KQL investigation labs.
 - **[Phishing-Investigations](https://github.com/DessyWhat/Phishing-Investigations)** — Phishing analysis and investigation notes.
