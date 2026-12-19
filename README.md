@@ -39,5 +39,3 @@ Microsoft AZ-900 · ITIL 4 Foundation · Linux Essentials
 B.S. Cybersecurity and Information Assurance — Western Governors University (2026)
 
 ---
-
-🌐 [My site](https://github.com/DessyWhat/website-main) · Always learning.
