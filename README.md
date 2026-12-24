@@ -1,6 +1,6 @@
 # Hi, I'm Khalid 👋
 
-Help Desk Technician moving into cybersecurity, working toward a SOC analyst role. I spend my time on detection engineering, log analysis, and documentation — and building homelabs to practice all three.
+IT Support Technician moving into cybersecurity, working toward a SOC analyst role. I spend my time on detection engineering, log analysis, and documentation — and building homelabs to practice all three.
 
 Always learning.
 
